@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="iHa5dKHjWZEAtpaQsZaT">
+    <mxGraphModel dx="528" dy="445" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="097jskmuxbcsVE3C5oYR-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Start" vertex="1">
+          <mxGeometry height="27" width="63" x="223" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="097jskmuxbcsVE3C5oYR-2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Enter mark1" vertex="1">
+          <mxGeometry height="34" width="120" x="194.5" y="139" as="geometry" />
+        </mxCell>
+        <mxCell id="097jskmuxbcsVE3C5oYR-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="average = (mark1 + mark2 + mark3) / 3" vertex="1">
+          <mxGeometry height="60" width="223.5" x="142.75" y="289" as="geometry" />
+        </mxCell>
+        <mxCell id="097jskmuxbcsVE3C5oYR-4" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Enter mark2" vertex="1">
+          <mxGeometry height="34" width="120" x="194.5" y="191" as="geometry" />
+        </mxCell>
+        <mxCell id="097jskmuxbcsVE3C5oYR-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="End" vertex="1">
+          <mxGeometry height="27" width="63" x="223" y="426" as="geometry" />
+        </mxCell>
+        <mxCell id="097jskmuxbcsVE3C5oYR-6" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Enter mark3" vertex="1">
+          <mxGeometry height="34" width="120" x="194.5" y="242" as="geometry" />
+        </mxCell>
+        <mxCell id="097jskmuxbcsVE3C5oYR-7" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Display average" vertex="1">
+          <mxGeometry height="34" width="120" x="194.5" y="373" as="geometry" />
+        </mxCell>
+        <mxCell id="097jskmuxbcsVE3C5oYR-8" edge="1" parent="1" source="097jskmuxbcsVE3C5oYR-1" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="097jskmuxbcsVE3C5oYR-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="269" y="181" as="sourcePoint" />
+            <mxPoint x="319" y="131" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="097jskmuxbcsVE3C5oYR-9" edge="1" parent="1" source="097jskmuxbcsVE3C5oYR-2" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="097jskmuxbcsVE3C5oYR-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="272" y="154" as="sourcePoint" />
+            <mxPoint x="265" y="149" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="097jskmuxbcsVE3C5oYR-10" edge="1" parent="1" source="097jskmuxbcsVE3C5oYR-4" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="097jskmuxbcsVE3C5oYR-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="265" y="183" as="sourcePoint" />
+            <mxPoint x="265" y="201" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="097jskmuxbcsVE3C5oYR-11" edge="1" parent="1" source="097jskmuxbcsVE3C5oYR-6" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="097jskmuxbcsVE3C5oYR-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="265" y="242" as="sourcePoint" />
+            <mxPoint x="265" y="252" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="097jskmuxbcsVE3C5oYR-12" edge="1" parent="1" source="097jskmuxbcsVE3C5oYR-3" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="097jskmuxbcsVE3C5oYR-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="265" y="286" as="sourcePoint" />
+            <mxPoint x="265" y="299" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="097jskmuxbcsVE3C5oYR-13" edge="1" parent="1" source="097jskmuxbcsVE3C5oYR-7" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="097jskmuxbcsVE3C5oYR-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="265" y="359" as="sourcePoint" />
+            <mxPoint x="265" y="383" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
