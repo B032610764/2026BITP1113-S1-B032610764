@@ -6,7 +6,6 @@ int main() {
     char grade[SIZE] = { 'A', 'B', 'C', 'D', 'E' };
     int numStudents[SIZE];
 
-    // Input number of students for each grade
     for (int i = 0; i < SIZE; i++) {
         cout << "Enter number of grade " << grade[i] << " students: ";
         cin >> numStudents[i];
